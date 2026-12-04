@@ -59,8 +59,7 @@ all back.
 - `box/herdr/charly.yml` — the `herdr` box image.
 - `candy/herdr/charly.yml` — the `herdr` candy plus its start scripts.
 - `charly.yml` — the `check-herdr-pod` bed and the `herdr-box` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
-- `CHANGELOG/` — per-CalVer history.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
